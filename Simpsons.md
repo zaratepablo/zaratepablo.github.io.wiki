@@ -42,4 +42,10 @@ que ser una mejor respuesta en el subjuego en el que se hizo "A". Gracias a Nels
 14. [Formación de expectativas II](https://www.youtube.com/watch?v=qnZFUQjk1LI) Los agentes forman expectativas en base a la información que tienen, y su utilidad depende de las expectativas que formaron.
 
 
-14. [Teoría de contratos](http://www.youtube.com/watch?v=a-a-5ms5600): Qué es un contrato? El diccionario lo define como un acuerdo legal que no se puede romper. Que no se puede romper.
+15. [Teoría de contratos](http://www.youtube.com/watch?v=a-a-5ms5600): Qué es un contrato? El diccionario lo define como un acuerdo legal que no se puede romper. Que no se puede romper.
+
+
+16. [Compatibilidad de Incentivos e Información Asimétrica](https://www.youtube.com/watch?v=-G-443xNMtA) Para que un contrato sea implementable, tiene que proveer los incentivos correctos y hacer que cada tipo de persona se autoseleccione en el contrato diseñado para él. Homero ignora esto, y finge ser discapacitado.
+
+17. [Selección Adversa y Riesgo Moral](https://www.youtube.com/watch?v=SL9_fYi7Dwk&t=1s) La política de discapacidad de la empresa hace que Homero engorde, para poder trabajar desde casa. 
+
