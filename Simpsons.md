@@ -13,6 +13,7 @@
 ): Para que una amenaza del estilo "Si haces A, entonces yo hago B" sea creíble, jugar "B" tiene que ser 
 que ser una mejor respuesta en el subjuego en el que se hizo "A". Gracias a Nelson, llegan a ese subjuego. 
  
+4. [Amenaza (no) creíble](https://www.youtube.com/watch?v=UYYd-hkzr_c) Misma amenaza, pero esta vez no es creíble porque no es mejor respuesta en el subjuego en el que se hizo "A"
 
 4. [Equilibrio Bayesiano Perfecto](http://www.youtube.com/watch?v=uQWb4t2w_T0)
 : Cuando Homero va a la universidad, cree que puede distinguir a los nerds y a los “populares” por su ropa y apariencia física (equilibrio separador). Pero en realidad, la apariencia no es informativa sobre el tipo de estudiante (equilibrio agrupador).
