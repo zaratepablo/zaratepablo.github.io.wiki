@@ -50,3 +50,6 @@ que ser una mejor respuesta en el subjuego en el que se hizo "A". Gracias a Nels
 
 17. [Selección Adversa y Riesgo Moral](https://www.youtube.com/watch?v=SL9_fYi7Dwk&t=1s) La política de discapacidad de la empresa hace que Homero engorde, para poder trabajar desde casa. 
 
+18. [Corrida cambiaria](https://www.youtube.com/watch?v=SPibMhDT_UI) 
+
+19. [Monopolio como fijador de precio](https://www.youtube.com/watch?v=lBcTYEewJPw) Un monopolista tiene la capacidad de fijar el precio a cobrar por su bien/servicio. Para decir el precio de la electricidad, Burns contrata economistas.
